@@ -115,6 +115,15 @@ class list{
         }
         head = prev;
     }
+    void middleofLL(){
+        Node* slow = head;
+        Node* fast = head ;
+        while(fast != NULL && fast->next != NULL){
+            slow = slow->next;
+            fast = fast->next->next;
+        }
+        cout<<slow->data;
+    }
 };
     int main(){
         list l ;
@@ -132,6 +141,9 @@ class list{
         cout<<endl;
         l.reversell();
         l.printLL();
-
+        l.push_back(126);
+        l.push_front(11);
+        l.printLL();
+        l.middleofLL();
 
     }

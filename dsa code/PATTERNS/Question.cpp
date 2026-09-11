@@ -16,7 +16,7 @@ int main(){
     for(int i = 0; i < n; i++){
           for(int j = 0 ; j < i; j++){
              cout<< n - j<<" ";
-        }
+        }   
         for (int k = 0 ; k < 2*(n-i)-1; k++){
             cout<< n - i <<" ";
         }
@@ -27,21 +27,21 @@ int main(){
     }
         cout<<endl;
     }
-    for(int i = n - 2 ; i >= 0; i--){
-          for(int j = 0 ; j < i; j++){
-             cout<< n - j<<" ";
+    // for(int i = n - 2 ; i >= 0; i--){
+    //       for(int j = 0 ; j < i; j++){
+    //          cout<< n - j<<" ";
            
-        }
-        for (int k = 0 ; k < 2*(n-i)-1; k++){
-            cout<< n - i <<" ";
-        }
-        if(i != 0){
-        for (int m = 0 ; m < i ; m++){
-            cout<< n - i + m + 1<<" ";
-        } 
-    }
-        cout<<endl;
-    }
+    //     }
+    //     for (int k = 0 ; k < 2*(n-i)-1; k++){
+    //         cout<< n - i <<" ";
+    //     }
+    //     if(i != 0){
+    //     for (int m = 0 ; m < i ; m++){
+    //         cout<< n - i + m + 1<<" ";
+    //     } 
+    // }
+    //     cout<<endl;
+    // }
     
     return 0;
 }
